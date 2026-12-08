@@ -1,0 +1,23 @@
+# Dataset (download from Kaggle - see README)
+brain-tumor-mri-dataset/
+*.zip
+
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.h5
+*.keras
+
+# OS
+.DS_Store
+data/
+bert-finetune/
+bert-fewshot/
